@@ -1,20 +1,20 @@
 {
-  "name": "logutils",
-  "package": "logutils",
-  "version": "1.0.0",
-  "title": "مكتبة logutils — مكتبة logutils للغة APL للغة APL",
-  "description": "مكتبة logutils للغة APL. كلمات عربية للغة APL تلف حزمة logutils.",
-  "entry": "logutils_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "logutils"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "logutils"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-logutils"
+ "name": "logutils",
+ "package": "logutils",
+ "version": "1.0.0",
+ "title": "مكتبة logutils للغة APL",
+ "description": "مكتبة logutils للغة APL. كلمات عربية للغة APL تلف حزمة logutils.",
+ "entry": "logutils_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "logutils"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "logutils"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-logutils"
 }
