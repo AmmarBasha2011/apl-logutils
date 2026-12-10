@@ -3,7 +3,7 @@
  "package": "logutils",
  "version": "1.0.0",
  "title": "مكتبة logutils للغة APL",
- "description": "مكتبة logutils للغة APL. كلمات عربية للغة APL تلف حزمة logutils.",
+ "description": "أدوات مساعدة للتسجيل بأسماء عربية: موائمات المسجّلات ومعالجة الاستثناءات.",
  "entry": "logutils_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
